@@ -21,7 +21,7 @@ _*NOTE: This step is only required if you are planning to modify the plugin sour
 Open your project's .uproject file with a text editor (like Notepad or Visual Studio Code).
 Add the plugin to the "Plugins" section in the file. For example:
 
-```
+```json
 "Plugins": [
     {
         "Name": "GameplayContainers",
