@@ -133,8 +133,13 @@ or add them dynamically when ever you want the player to be able to use containe
 
 Here is an example using Blueprints:
 
-![](https://github.com/imnazake/gameplay-containers-demo/blob/master/Docs/GrantAbilitiesExample.png)
+In this picture, I created a variable that holds all the abilities:
 ![](https://github.com/imnazake/gameplay-containers-demo/blob/master/Docs/GrantedAbilitiesExample.png)
+
+And on begin play you can just give those abilities to the ability system:
+![](https://github.com/imnazake/gameplay-containers-demo/blob/master/Docs/GrantAbilitiesExample.png)
+
+Here is how to register a player to be able to use another container that they do not own:
 ![](https://github.com/imnazake/gameplay-containers-demo/blob/master/Docs/RegisterUserExample.png)
 
 ### Configure Inventory Component
