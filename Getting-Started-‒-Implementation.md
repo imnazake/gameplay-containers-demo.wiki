@@ -48,7 +48,7 @@ AGCDemoCharacter::AGCDemoCharacter()
     // bAttachToPawn = true;
 
     // Create the Inventory Component
-    InventoryComponent = CreateDefaultSubobject<UGameplayInventoryComponent>(TEXT("InventoryComponent"));
+    InventoryComponent = CreateDefaultSubobject<UInventoryComponent>(TEXT("InventoryComponent"));
 
     // If you want to use this for multiplayer
     InventoryComponent->SetIsReplicated(true);
@@ -75,7 +75,7 @@ Here is an example using C++ where the ability system lives on the player state 
 AGCDemoPlayerState::AGCDemoPlayerState()
 {
 	// Create ability system component, and set it to be explicitly replicated or not if you are not making a multiplayer game
-	AbilitySystemComponent = CreateDefaultSubobject<UGDAbilitySystemComponent>(TEXT("AbilitySystemComponent"));
+	AbilitySystemComponent = CreateDefaultSubobject<UAbilitySystemComponent>(TEXT("AbilitySystemComponent"));
         AbilitySystemComponent->SetReplicationMode(EGameplayEffectReplicationMode::Mixed); // Use Full for single player games
 	AbilitySystemComponent->SetIsReplicated(true);
 
@@ -94,7 +94,7 @@ void AGCDemoCharacter::PossessedBy(AController * NewController)
 	if (PS)
 	{
 		// Set the ASC on the Server. Clients do this in OnRep_PlayerState()
-		AbilitySystemComponent = Cast<UGDAbilitySystemComponent>(PS->GetAbilitySystemComponent());
+		AbilitySystemComponent = PS->GetAbilitySystemComponent();
 
 		// AI won't have PlayerControllers so we can init again here just to be sure. No harm in initing twice for heroes that have PlayerControllers.
 		PS->GetAbilitySystemComponent()->InitAbilityActorInfo(PS, this);
@@ -113,7 +113,7 @@ void AGCDemoCharacter::OnRep_PlayerState()
 	if (PS)
 	{
 		// Set the ASC for clients. Server does this in PossessedBy.
-		AbilitySystemComponent = Cast<UGDAbilitySystemComponent>(PS->GetAbilitySystemComponent());
+		AbilitySystemComponent = PS->GetAbilitySystemComponent();
 
 		// Init ASC Actor Info for clients. Server will init its ASC when it possesses a new Actor.
 		AbilitySystemComponent->InitAbilityActorInfo(PS, this);
