@@ -133,7 +133,9 @@ or add them dynamically when ever you want the player to be able to use containe
 
 Here is an example using Blueprints:
 
-
+![](https://github.com/imnazake/gameplay-containers-demo/blob/master/Docs/GrantAbilitiesExample.png)
+![](https://github.com/imnazake/gameplay-containers-demo/blob/master/Docs/GrantedAbilitiesExample.png)
+![](https://github.com/imnazake/gameplay-containers-demo/blob/master/Docs/RegisterUserExample.png)
 
 ### Configure Inventory Component
 
