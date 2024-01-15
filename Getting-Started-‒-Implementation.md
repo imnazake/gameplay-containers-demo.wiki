@@ -69,6 +69,8 @@ ELifetimeCondition AGCDemoCharacter::AllowActorComponentToReplicate(const UActor
 
 You need to register the inventory component with an ability system component for it to be able to activate abilities and basically use the ability system
 
+Here is an example using C++ where the ability system lives on the player state class:
+
 ```cpp
 AGCDemoPlayerState::AGCDemoPlayerState()
 {
@@ -120,6 +122,18 @@ void AGCDemoCharacter::OnRep_PlayerState()
 
 }
 ```
+
+### Grant Your Ability System The Gameplay Container Abilities You Created
+
+Where ever you grant abilities in your game, you can include the gameplay container abilities to be added when the game starts
+or add them dynamically when ever you want the player to be able to use containers
+
+**NOTE: those abilities are shared, which means if granted a player will be able to use all containers they own (eg. Inventory, Hotbar, etc...)**
+**For containers they don't own, you need to explicitly call** `RegisterUser` **to start using another container, and** `UnregisterUser` **when your done and don't want to use anymore.**
+
+Here is an example using Blueprints:
+
+
 
 ### Configure Inventory Component
 
