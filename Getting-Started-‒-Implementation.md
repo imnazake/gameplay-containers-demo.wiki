@@ -83,18 +83,41 @@ AGCDemoPlayerState::AGCDemoPlayerState()
 ```
 
 ```cpp
+// Server only
 void AGCDemoCharacter::PossessedBy(AController * NewController)
 {
 	Super::PossessedBy(NewController);
 
-	if (AbilitySystemComponent)
+	AGCDemoPlayerState* PS = GetPlayerState<AGCDemoPlayerState>();
+	if (PS)
 	{
-		AbilitySystemComponent->InitAbilityActorInfo(this, this);
-                
+		// Set the ASC on the Server. Clients do this in OnRep_PlayerState()
+		AbilitySystemComponent = Cast<UGDAbilitySystemComponent>(PS->GetAbilitySystemComponent());
+
+		// AI won't have PlayerControllers so we can init again here just to be sure. No harm in initing twice for heroes that have PlayerControllers.
+		PS->GetAbilitySystemComponent()->InitAbilityActorInfo(PS, this);
+                InventoryComponent->RegisterWithAbilitySystem(AbilitySystemComponent);  
+	}
+}
+```
+
+```cpp
+// Client only
+void AGCDemoCharacter::OnRep_PlayerState()
+{
+	Super::OnRep_PlayerState();
+
+	AGCDemoPlayerState* PS = GetPlayerState<AGCDemoPlayerState>();
+	if (PS)
+	{
+		// Set the ASC for clients. Server does this in PossessedBy.
+		AbilitySystemComponent = Cast<UGDAbilitySystemComponent>(PS->GetAbilitySystemComponent());
+
+		// Init ASC Actor Info for clients. Server will init its ASC when it possesses a new Actor.
+		AbilitySystemComponent->InitAbilityActorInfo(PS, this);
+                InventoryComponent->RegisterWithAbilitySystem(AbilitySystemComponent);  
 	}
 
-	// ASC MixedMode replication requires that the ASC Owner's Owner be the Controller.
-	SetOwner(NewController);
 }
 ```
 
