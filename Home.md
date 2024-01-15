@@ -25,6 +25,6 @@ We welcome contributions from the community! If you encounter issues, have featu
 
 ## License
 
-The Gameplay Containers Plugin is licensed under the [MIT License](link-to-license).
+This plugin is released under the [Unreal Engine EULA](https://www.unrealengine.com/en-US/eula/unreal) and [Marketplace Distribution Agreement](https://www.unrealengine.com/en-US/marketplace-distribution-agreement)  
 
 For more details, visit the [GitHub Repository](link-to-github-repo).
