@@ -1,6 +1,7 @@
 # Gameplay Containers Plugin
 
-Welcome to the documentation for the Gameplay Containers Plugin! This plugin enhances Unreal Engine's Gameplay Ability System by providing a flexible and customizable container system for managing in-game items and inventory.
+Welcome to the documentation for the Gameplay Containers Plugin! 
+This plugin enhances Unreal Engine's Gameplay Ability System by providing a flexible and customizable container system for managing in-game items and inventories.
 
 ## Features
 
