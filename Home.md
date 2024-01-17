@@ -26,5 +26,3 @@ Contributions and feedback are highly valued. If you encounter issues or have su
 ## License
 
 This plugin is released under the [Unreal Engine EULA](https://www.unrealengine.com/en-US/eula/unreal) and [Marketplace Distribution Agreement](https://www.unrealengine.com/en-US/marketplace-distribution-agreement)  
-
-For more details, visit the [GitHub Repository](https://github.com/imnazake/gameplay-containers).
