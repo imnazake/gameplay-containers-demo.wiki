@@ -17,3 +17,5 @@ To create a new container, follow these steps:
 7. Ensure your new container is added to an actor (e.g., Character, Pawn, Player state, Player controller, Actor, etc.).
 
 **Note:** For player-owned containers, register them with an ability system component using `RegisterWithAbilitySystem` and provide a reference to the ability system. Unregister using `UnregisterAbilitySystem` when no longer needed and requiring uninitialized state.
+
+**Note:** For containers not owned by a player or owned by other players, if it meets any conditions you might have for a player to use them, you need to call `RegisterUser` and then pass in their ability system component reference for a player to be able to use those containers. When done you can call `UnregisterUser` to unregister the user's ability system component and prevent it from using the other container again.
