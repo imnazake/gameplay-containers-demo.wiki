@@ -19,4 +19,4 @@ Assign input configurations in the data assets specifically designed for this pu
 
 Make sure to check if the data asset named `GameplayContainers_InputConfig` is already created. If not, create it and assign the necessary configurations.
 
-By following these steps, you ensure a seamless integration of the Gameplay Containers plugin into your project.
+By following these steps, you ensure a valid setup for input and attributes mapping.
