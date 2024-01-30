@@ -141,7 +141,7 @@ In this picture, I created a variable that holds all the abilities:
 And on begin play you can just give those abilities to the ability system:
 ![](https://github.com/imnazake/gameplay-containers-demo/blob/master/Docs/Images/GrantAbilitiesExample.png)
 
-Here is how to register a player to be able to use another container that they do not own:
+Here is a simple example how to register a player to be able to use another container that they do not own based on simple collision checks (this might be different if you have your own interaction system, you will need to register the user when interaction starts and unregister them when it ends):
 ![](https://github.com/imnazake/gameplay-containers-demo/blob/master/Docs/Images/RegisterUserExample.png)
 
 ### Configure Inventory Component
