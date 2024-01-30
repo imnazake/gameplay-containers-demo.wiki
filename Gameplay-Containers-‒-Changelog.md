@@ -1,4 +1,4 @@
-# Gameplay Containers Plugin - Changelog
+# Plugin - Changelog
 
 ## Version 1.0
 - Initial Release
