@@ -1,5 +1,7 @@
 ### Implementing Gameplay Containers Plugin
 
+**Note:** This plugin is using the new replicated sub objects list, that was introduced in UE 5.1, therefore it requires that to be enabled by default otherwise it will not replicate properly.
+
 To implement the Gameplay Containers Plugin and add an inventory component to a class, follow these steps:
 
 ### Add the Inventory Component to a Class
