@@ -95,10 +95,8 @@ void AGCDemoCharacter::PossessedBy(AController * NewController)
 	AGCDemoPlayerState* PS = GetPlayerState<AGCDemoPlayerState>();
 	if (PS)
 	{
-		// Set the ASC on the Server. Clients do this in OnRep_PlayerState()
-		AbilitySystemComponent = PS->GetAbilitySystemComponent();
-
-		// AI won't have PlayerControllers so we can init again here just to be sure. No harm in initing twice for heroes that have PlayerControllers.
+		// AI won't have PlayerControllers so we can init again here just to be sure. 
+                // No harm in initing twice for heroes that have PlayerControllers.
 		PS->GetAbilitySystemComponent()->InitAbilityActorInfo(PS, this);
                 InventoryComponent->RegisterWithAbilitySystem(AbilitySystemComponent);  
 	}
@@ -114,9 +112,6 @@ void AGCDemoCharacter::OnRep_PlayerState()
 	AGCDemoPlayerState* PS = GetPlayerState<AGCDemoPlayerState>();
 	if (PS)
 	{
-		// Set the ASC for clients. Server does this in PossessedBy.
-		AbilitySystemComponent = PS->GetAbilitySystemComponent();
-
 		// Init ASC Actor Info for clients. Server will init its ASC when it possesses a new Actor.
 		AbilitySystemComponent->InitAbilityActorInfo(PS, this);
                 InventoryComponent->RegisterWithAbilitySystem(AbilitySystemComponent);  
