@@ -18,7 +18,7 @@ Creating equippable items follows a similar process:
 
 3. Create a blueprint class inheriting from `GameplayEquipmentDefinition`. Assign it to the equipment fragment inside the item definition.
 
-4. Set up the equipment definition, specifying the class to use when instantiating the equipment item instance (typically `GameplayEquipmentInstance` unless modified or extended).
+4. Set up the equipment definition, specifying the class to use when instantiating the equipment item instance (typically `GameplayEquipmentInstance` unless modified or extended eg. RangedWeaponInstance or MeleeWeaponInstance etc...).
 
 5. Assign actors to spawn for this type of equipment, indicating sockets for attachment and applying relative transforms if necessary. Customize the `GameplayEquipment` blueprint class for additional features like materials, meshes, particle effects, etc.
 
