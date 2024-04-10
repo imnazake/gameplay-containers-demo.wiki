@@ -2,7 +2,7 @@
 
 To create new items, follow these steps:
 
-1. Create a blueprint inheriting from `GameplayItemDefinition`. Configure item properties and extend functionality using fragments. Consider fragments for specific behaviors like crafting or smelting.
+1. Create a primary data asset inheriting from `GameplayItemDefinition`. Configure item properties and extend functionality using fragments. Consider fragments for specific behaviors like crafting or smelting.
 
 2. Choose the item instance class to use when instantiating the item. Note that an item definition may exist independently for identification purposes, while the item instance is created when the item starts existing (e.g., in a player's inventory or as a dropped pickup).
 
