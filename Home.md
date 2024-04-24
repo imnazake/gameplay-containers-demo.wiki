@@ -5,7 +5,7 @@ This plugin enhances Unreal Engine's Gameplay Ability System by providing a flex
 
 ## Features
 
-- **Offers an inventory, hotbar, equipment components ready for use.
+- Offers an inventory, hotbar, equipment components ready for use.
 - **Container System**: Create and manage containers and slots effortlessly.
 - **Item Handling**: Handle various types of items, including stacking, splitting, merging and attachments.
 - **Notification System**: Receive notifications for changes in specific containers, like item additions, removals, and updates.
