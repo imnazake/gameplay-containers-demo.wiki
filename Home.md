@@ -1,15 +1,16 @@
 # Gameplay Containers Plugin
 
 Welcome to the documentation for the Gameplay Containers Plugin! 
-This plugin enhances Unreal Engine's Gameplay Ability System by providing a flexible and customizable container system for managing in-game items and inventories.
+This plugin enhances Unreal Engine's Gameplay Ability System by providing a flexible and customizable framework for creating containers and items managing them in-game.
 
 ## Features
 
-- **Container System**: Create and manage inventories, hotbars, and equipment slots effortlessly.
-- **Item Handling**: Handle various types of items, including stacking, splitting, and merging.
-- **Notification System**: Receive notifications for changes in your inventory, such as item additions, removals, and updates.
+- **Offers an inventory, hotbar, equipment components ready for use.
+- **Container System**: Create and manage containers and slots effortlessly.
+- **Item Handling**: Handle various types of items, including stacking, splitting, merging and attachments.
+- **Notification System**: Receive notifications for changes in specific containers, like item additions, removals, and updates.
 - **Network Replication**: Seamless multiplayer support with built-in network replication.
-- ~~**Overflow Handling**: Optionally support overflowing items when a container reaches its maximum capacity.~~ **(Reverted Unstable)**
+- ~~**Overflow Handling**: Optionally support overflowing items when a container reaches its maximum capacity.~~ **(Unstable changes may be reintroduced in the future.)**
 - **Extensibility**: Easily integrate the plugin with other Unreal Engine systems and plugins.
 
 ## Getting Started
