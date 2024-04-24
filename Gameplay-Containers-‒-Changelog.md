@@ -1,5 +1,30 @@
 # Plugin - Changelog
 
+## Version 1.2
+
+### News
+Unreal Engine 5.1 users will no longer receive plugin updates.
+
+### Enhancements
+- Added stack fragment.
+- Added weight fragment.
+- Added actions fragment.
+- Added attachments fragment to enable item attachment functionality.
+- Added a weight attribute set for weight management.
+- Implemented an attachment system allowing items to be attached to each other.
+- Implemented gameplay container slots context menus and their respective options.
+- Customizable item actions now represent context menu options and primary actions.
+- Implemented a function to generate global random items based on random loot generation, considering all existing item assets.
+- Introduced a new interface for customizing item drop locations from containers, allowing per-container customization from the container's owning actor.
+
+### Fixes
+- Major refactoring and improvements to gameplay container component functions.
+- Changed item and equipment definitions to use primary data assets and data assets relatively.
+- Updated container and slot definitions to utilize data assets.
+- Fixed the implementation of displaying item rarities and tooltips widgets.
+- Enhanced the rarity fragment and included additional premade rarity examples.
+- Improved the implementation and interaction between the gameplay container component and the ability system component for activating abilities via gameplay events.
+
 ## Version 1.1
 
 ### Fixes
