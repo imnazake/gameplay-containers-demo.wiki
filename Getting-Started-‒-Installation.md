@@ -48,3 +48,6 @@ Enable the Plugin in the Editor:
 
 In the Unreal Engine editor, go to the "Edit" menu and select "Plugins."
 Find your plugin in the list and make sure it's enabled.
+
+### Tutorial
+[Watch On Youtube](https://youtu.be/JyhhhH12Qkc)
