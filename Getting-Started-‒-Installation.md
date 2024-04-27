@@ -1,6 +1,10 @@
 # Getting Started
 
-Installing a plugin in Unreal Engine involves a few steps. 
+Installing a plugin in Unreal Engine involves a few steps.
+
+### Tutorial
+[Watch On Youtube](https://youtu.be/JyhhhH12Qkc)
+ 
 Here's a guide on how to install a plugin to your project:
 
 ### Download the Plugin:
@@ -48,6 +52,3 @@ Enable the Plugin in the Editor:
 
 In the Unreal Engine editor, go to the "Edit" menu and select "Plugins."
 Find your plugin in the list and make sure it's enabled.
-
-### Tutorial
-[Watch On Youtube](https://youtu.be/JyhhhH12Qkc)
