@@ -1,5 +1,8 @@
 # Creating New Items
 
+### Tutorial
+[Watch On Youtube](https://www.youtube.com/watch?v=PFU4siAEC2E)
+
 To create new items, follow these steps:
 
 1. Create a primary data asset inheriting from `GameplayItemDefinition`. Configure item properties and extend functionality using fragments. Consider fragments for specific behaviors like crafting or smelting.
