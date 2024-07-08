@@ -1,6 +1,6 @@
 # Plugin - Changelog
 
-##Version 1.3
+## Version 1.3
 
 ### Features
 - Exposed more delegates to Blueprints.
