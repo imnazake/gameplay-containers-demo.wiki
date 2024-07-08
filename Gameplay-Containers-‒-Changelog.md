@@ -1,5 +1,25 @@
 # Plugin - Changelog
 
+##Version 1.3
+
+### Features
+- Exposed more delegates to Blueprints.
+- Added more Blueprint implementable functions for container events.
+- Added more delegates for items being added/removed and equipped/unequipped.
+- Added more implementable functions for attachments added/removed/updated and changed.
+- Added a new action to view item details.
+
+### Improvements
+- Improved container changes detection on client side.
+- Improved the blueprint events names to be more clear and readable.
+- Changed the gameplay container subsystem to a local player subsystem.
+
+### Bug Fixes
+- Fixed the equipment instance OnEquipped function not being called in standalone mode.
+
+### Maintenance
+- Removed some unused classes and interfaces.
+
 ## Version 1.2
 
 ### News
