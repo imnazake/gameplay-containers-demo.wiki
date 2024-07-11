@@ -67,35 +67,8 @@ See the image below for reference:
 
 See the code below for reference:
 
-**MyPlayerState.h**
+![0111](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/516be33f-605c-4b5d-8859-49d9d7b5e94b)
 
-// Fill out your copyright notice in the Description page of Project Settings.
-
-`#pragma once
-
-`#include "CoreMinimal.h"
-`#include "AbilitySystemInterface.h"
-`#include "GameFramework/PlayerState.h"
-`#include "MyPlayerState.generated.h"
-
-`/**
- `* 
- `*/
-`UCLASS(Blueprintable, BlueprintType)
-`class MYPROJECT_API AMyPlayerState : public APlayerState, public IAbilitySystemInterface
-`{
-    `GENERATED_BODY()
-
-`public:
-    `AMyPlayerState();
-
-    `// IAbilitySystemInterface
-    `virtual UAbilitySystemComponent* GetAbilitySystemComponent() const override;
-    `// ~IAbilitySystemInterface
-
-    `UPROPERTY(VisibleDefaultsOnly, BlueprintReadOnly, Category = "AbilitySystem")
-    `UAbilitySystemComponent* AbilitySystemComponent;
-`};`
-
+![Captureqqqqqq](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/deaf5652-9612-4ac2-a855-5cfa59e6a0df)
 
 
