@@ -21,3 +21,24 @@ See the image below for reference:
 ![01](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/c01d554b-bfad-4552-99a5-0ca09385cbcf)
 ![03](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/c167896a-0397-4234-aaeb-1dc1ac3fb5d8)
 
+**Step 4:** Open your project in Unreal Editor, and go to `Edit > Plugins > Gameplay` category. Ensure that the plugin "Gameplay Containers" is enabled. If it's not, click on the enable checkbox to the left, and you might be prompted to restart the editor.
+
+See the image below for reference:
+
+![Capturexxx](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/b9dfd6ee-0ec3-41db-b286-55084ccc4976)
+
+**Note:** Also, make sure the `Gameplay Abilities` plugin and `Enhanced Input` plugins are enabled in your project.
+
+**Step 5:** Now let's get to the implementation. If your project is a Blueprint project (does not have C++ code), you will need to do this step to make it a C++ project.
+
+Go to `Tools > New C++ Class` and choose `Character`, `PlayerController`, `PlayerState`, or whatever class you would like to use for the Gameplay Ability System component, which is required to use the Gameplay Containers plugin.
+
+**Note:** For multiplayer games, it's recommended to put the Gameplay Ability System component in the `PlayerState` or the `Character` (I prefer `PlayerState`). For single-player games, it probably does not matter; you can even put it in the `PlayerController` class.
+I'm going to use the player state in this case.
+
+See the image below for reference:
+
+![sss](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/aafafbf3-5a04-445a-8783-5ded7ba0b83f)
+
+
+
