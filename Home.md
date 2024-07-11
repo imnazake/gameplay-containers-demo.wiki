@@ -14,11 +14,10 @@ This plugin enhances Unreal Engine's Gameplay Ability System by providing a flex
 
 ## Getting Started
 
-1. **Installation**: Follow the installation instructions in the [Installation Guide](https://github.com/imnazake/gameplay-containers-demo/wiki/Getting-Started-%E2%80%92-Installation).
-2. **Usage**: Explore the [Usage Guide](https://github.com/imnazake/gameplay-containers-demo/wiki/Getting-Started-%E2%80%92-Implementation) to understand how to integrate and use the plugin in your project.
-3. **Demo Project**: Check out the [Demo Project](https://github.com/imnazake/gameplay-containers-demo) to see practical examples and implementation details.
-4. **Documentation**: Refer to the [API Reference](https://imnazake.github.io/gameplay-containers-docs/annotated.html) for detailed information on classes, functions, and properties.
-5. **Support**: Join our Discord server if you have any questions or if you need help. [Join Discord](https://discord.gg/AKavNKeDmd)
+1. **Setup Guide**: Follow the setup guide instructions in the [Setup Guide](https://github.com/imnazake/gameplay-containers-demo/wiki/Setup-Guide-%E2%80%92-Setting-Up-the-Gameplay-Containers-Plugin-in-Your-Project).
+2. **Demo Project**: Check out the [Demo Project](https://github.com/imnazake/gameplay-containers-demo) to see practical examples and implementation details.
+3. **Documentation**: Refer to the [API Reference](https://imnazake.github.io/gameplay-containers-docs/annotated.html) for detailed information on classes, functions, and properties.
+4. **Support**: Join our Discord server if you have any questions or if you need help. [Join Discord](https://discord.gg/AKavNKeDmd)
 
 ## Contribution
 
