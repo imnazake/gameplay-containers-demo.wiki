@@ -190,7 +190,7 @@ _**NOTE:** these are the default settings._
 ![05](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/98aa2a9c-32c0-47f1-935d-577ceac71d8f)
 ![06](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/e407bb77-fe17-4916-829c-594a3d89bb59)
 ![07](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/7e21dd3e-b271-43a5-9687-8e8ae935552d)
-![08](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/d550c9c8-31eb-44ab-873f-940d4878f99a)
+![08](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/24fab83d-c96f-49fc-9d71-6a24347d5edd)
 ![09](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/f86ac830-147e-469c-a832-1331e5231f39)
 ![10](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/759d74c0-ae28-4478-944d-4e9c638f004f)
 ![11](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/b706803f-4f54-4af5-a659-2141d6683a02)
