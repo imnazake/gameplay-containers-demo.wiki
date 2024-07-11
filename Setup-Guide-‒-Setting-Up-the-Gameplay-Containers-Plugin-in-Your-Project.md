@@ -225,5 +225,43 @@ Then setup the blueprint code to grant the abilities to the ability system on be
 
 ![wwww](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/714284fd-319d-4079-81e7-afb3b812fd6d)
 
+Don't forget to select the blueprint classes to be used by the game mode here:
+
+![asdasd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/0c50d50f-b050-48c2-84d1-4ee399ad587c)
+
+**Step 33:** Now let's setup the input for the attachment menu, and the slot context menu. We will need to create a player controller class in C++ for this to implement the `IGameplayTagAssetInterface` interface. Create a player controller C++ class and open your IDE to edit the source code
+
+![00001](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/b807cea9-e396-4821-97b9-3a1f5b767af6)
+![00002](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/987dbae6-2e05-4907-958e-66cc7863ff31)
+
+Your C++ PlayerController should look like this,
+Most importantly add IGameplayTagAssetInterface, and OwnedTags variable, then implement the interface function GetOwnedGameplayTags
+
+![qqqq](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/b1a8eb51-8314-4efb-bab9-a41093eed559)
+![002](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/4a8ec7bb-2b7e-4135-9b0c-3479b05c5b98)
+
+**NOTE: Also make sure that you add "GameplayTags" module to your project Build.cs file like the image below:**
+
+![000](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/ca838c03-78f8-453b-a000-1f09a9e2679a)
+
+Now you will need to close unreal engine editor, and press button in the IDE to compile the code and run the editor.
+
+**Step 34:** Reparent your player controller blueprint to use the player controller class created in C++
+
+![wwqqweqe](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/ae2aeed0-bacf-40a6-8a30-5bacb1ed7cb7)
+![wwww](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/8e1409e4-7f66-4b5f-870a-fb4e796e8f2e)
+
+Now make sure you select your player controller class to be used by the world settings and the game mode :
+
+![dwdwdw](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/a6e25f5b-d567-4bef-8395-ab4a0abc0e93)
+
+Now open your player controller blueprint, and add the following blueprint nodes:
+
+![qqqq](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/928150b9-43cf-4522-9d57-6e7a17b24fc9)
+![qqqqqss](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/6f13aec2-b11a-4465-a6a8-e1d20f373b53)
+![dwdwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/50aa39e7-6b31-4c37-b1b6-8630d125cfb5)
+
+
+
 
 
