@@ -71,4 +71,13 @@ See the code below for reference:
 
 ![Captureqqqqqq](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/deaf5652-9612-4ac2-a855-5cfa59e6a0df)
 
+**Step 12:** Now, let's initialize the Gameplay Ability System. To do this, we will need to create a character class (or a pawn class if your project does not use the character class). You will need to compile the current code to open the Unreal Editor and add a Character C++ class to your project.
+You can press the green triangle button to compile and start the unreal engine editor from your IDE (Or simple click save all and then open the editor from your project folder and it will automatically compile the code)
+
+See the image below for reference:
+
+![xxxx](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/d69e0f3a-575f-49d1-9c0f-181e35c826ef)
+
+
+
 
