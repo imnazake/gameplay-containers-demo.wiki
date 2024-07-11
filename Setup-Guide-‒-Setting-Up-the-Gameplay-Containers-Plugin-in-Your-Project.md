@@ -292,4 +292,30 @@ Now press compile and save for the slot widget blueprint.
 
 **Step 35:** Now lets setup the user interface (UI)
 
+For the user interface, you can either replicate/adjust the layout from the WBP_HUD and WBP_InventoryWindow widgets to your own widgets, or utilize both of those widgets directly. In `GameplayContainers/Content/UI`
 
+![dwdwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/e85ca6be-f97a-4e3d-85ed-cef97e48a042)
+
+* Assuming that you don't have any UI setup, here is a simple setup to display the inventory, equipment, hotbar and other UI elements for the gameplay containers plugin
+
+In your PlayerController blueprint create 2 variables of type UserWidget (Object Reference)
+
+![qwqwdqwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/9bd8d2f8-6916-4b88-a283-b02855fde129)
+
+On BeginPlay event, add the following blueprint nodes, to create the UI widgets for the HUD and the inventory window.
+
+![wdw](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/521dbd4c-023f-43cf-9016-1df0b4b1703f)
+
+Then by default the HUD widget should be added to the view port.
+
+Now to show or hide the inventory, I use the button "I", the following blueprint code will show/hide the inventory UI every time you press "I"
+
+![Captureqqqq](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/48cddf85-6723-4bcb-b721-ab662647a50a)
+![asdasdasd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/e1d64bb3-d856-446d-953a-f89815e32687)
+
+After adding this you are pretty much done, now you can press Play and test the gameplay containers plugin features: the inventory system, the hotbar component and the equipment manager.
+
+![qww](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/df495d95-adea-4983-a134-d1925a66738e)
+![sdasd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/55eaae56-c57e-4d10-b72f-5e0a4fc2b10c)
+
+Check the keybindings in the inventory window to see which keybinds perform which action.
