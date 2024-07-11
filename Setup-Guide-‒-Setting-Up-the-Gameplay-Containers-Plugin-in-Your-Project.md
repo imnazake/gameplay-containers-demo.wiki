@@ -113,8 +113,26 @@ Now the Gameplay Containers plugin provides 4 default ready-to-use containers:
 ![aaadwdwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/34beaa7c-3019-4ed0-8d5f-19a835323c16)
 
 _**NOTE:** You will also need to add and implement this function for the equipment component to work properly_
+**PostInitializeComponents** In your character class, player controller class, or player state...
 
 ![00022](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/e47c7739-0226-4ae4-90ad-35b9c3acfd5a)
 ![00333](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/a042730e-4371-4c51-b46e-a6da5e41ab52)
+
+**Step 18:** Everything should now be ready on the C++ side. Let's proceed to set up and configure the editor.
+Press the green triangle button again to compile the project code and run the Unreal Engine Editor.
+
+**Step 20:** With Unreal Engine Editor open, go to the Content Browser. Press the settings button on the left and ensure that "Show Plugin Content" is checked.
+
+![sssss](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/17db355b-a428-4f00-a317-0d52c6903c4a)
+![aaa](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/eb174525-d9b7-4739-b754-5c8afff6403e)
+
+**Step 21:** Now, let's open our Character class blueprint (if your project was a blueprint project). Reparent your Character class to inherit from the class you created in C++, `MyCharacter` in this case.
+
+_**NOTE:** If your project was a c++ project already you might skip this_
+
+![Captureaaaa](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/5c188a76-df75-4bd0-b702-76db93b0fd33)
+![wwwww](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/3638eee8-9c4d-4614-8a09-35e814c0320c)
+_Choose the class you created in C++_
+![Captureadaadad](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/78ee03c2-4362-4960-87ad-39d38458b388)
 
 
