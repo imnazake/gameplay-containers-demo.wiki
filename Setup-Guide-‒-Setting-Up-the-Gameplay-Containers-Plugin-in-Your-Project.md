@@ -203,6 +203,19 @@ _**NOTE:** these are the default settings._
 
 **NOTE: By default we only modify the inventory capacity by inventory max capacity attribute from InventoryCapactiySet attribute set. You can add your own if you wish**
 
+Go to `Edit > Project Settings` and under the Plugins category, click on `Gameplay Container`.
+
 ![dadadad](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/c8cee834-f752-4aba-a9ba-bcbfd7df4e77)
+
+**Step 30:** Give all abilities from the Gameplay Containers plugin to your player character to enable usage of the inventory, hotbar, equipment components, etc.
+
+Since the gameplay ability system is on the player state in my case I will create a blueprint that inherits from the player state class I created in C++ earlier.
+
+**NOTE: If you already have a blueprint for the player state reparent it to use the player state class you created earlier in the C++ code.**
+
+![dsdsd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/fa8f00a2-186f-4be9-a458-bf8e47e21ceb)
+
+**Step 32:** Create a variable of type `Gameplay Ability Class` and make it an array. This variable will hold all the abilities that should be added to our player's Ability System component on Begin Play.
+
 
 
