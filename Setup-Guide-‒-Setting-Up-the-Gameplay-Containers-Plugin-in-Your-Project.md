@@ -54,3 +54,49 @@ See the image below for reference:
 See the image below for reference:
 
 ![qqdwqdwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/76fbc71f-4ab8-41e0-85f1-21f2d12f0846)
+
+**Step 9:** Click "Save All" in your IDE, then close the IDE and Unreal Engine Editor. Next, navigate to your project folder, right-click your Unreal project file, and choose "Generate Visual Studio project files."
+
+See the image below for reference:
+
+![ssqqq](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/91a5e82f-2585-4ef1-ae36-41cea81149ac)
+
+**Step 10:** Now, open the project in your IDE again by double-clicking on the `YourProject` file (not the Unreal Engine editor file, but the one for your IDE such as Visual Studio or JetBrains Rider).
+
+**Step 11:** Now, let's open the class we added—in this case, I added the `PlayerState`—and set up the Gameplay Ability System component.
+
+See the code below for reference:
+
+**MyPlayerState.h**
+
+`// Fill out your copyright notice in the Description page of Project Settings.`
+
+`#pragma once`
+
+`#include "CoreMinimal.h"`
+`#include "AbilitySystemInterface.h"`
+`#include "GameFramework/PlayerState.h"`
+`#include "MyPlayerState.generated.h"`
+
+`/**`
+ `* `
+ `*/`
+`UCLASS(Blueprintable, BlueprintType)`
+`class MYPROJECT_API AMyPlayerState : public APlayerState, public IAbilitySystemInterface `
+`{`
+	`GENERATED_BODY()`
+
+`public:`
+
+	`AMyPlayerState();`
+
+	`//~ IAbilitySystemInterface`
+	`virtual UAbilitySystemComponent* GetAbilitySystemComponent() const override;`
+	`//~ IAbilitySystemInterface`
+
+	`UPROPERTY(VisibleDefaultsOnly, BlueprintReadOnly, Category = "AbilitySystem")`
+	`UAbilitySystemComponent* AbilitySystemComponent;`
+	
+`};`
+
+
