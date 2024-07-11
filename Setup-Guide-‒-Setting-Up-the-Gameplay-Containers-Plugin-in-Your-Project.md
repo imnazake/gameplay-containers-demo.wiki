@@ -16,3 +16,8 @@ See the image below for reference:
 
 * **Note:** Create the `Plugins` folder if it does not exist already, and paste the `GameplayContainers` folder in there.
 
+See the image below for reference:
+
+![01](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/c01d554b-bfad-4552-99a5-0ca09385cbcf)
+![03](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/c167896a-0397-4234-aaeb-1dc1ac3fb5d8)
+
