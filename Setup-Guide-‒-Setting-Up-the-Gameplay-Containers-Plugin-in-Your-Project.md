@@ -164,4 +164,38 @@ _**NOTE:** Startup Items allows you to specify which items should be added to th
 ![ddwdwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/ed08e7c7-d7b3-4b64-b866-b4c957fbbc66)
 ![qwdqwdqwdaaa](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/601f10f2-e740-4576-a26b-a2990710673d)
 
+**Step 26:** Now, let's implement the Hotbar component input actions. By default, the Hotbar has 6 slots, so I've added 6 input actions. You can adjust the number of slots and input actions as needed.
+
+_**NOTE:** the slot index always starts from 0 so for the first slot its 0 and last slot is (N - 1)_
+
+![qwdqwdqwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/bc3d5bb6-22d1-4aab-b271-e7fb982ac971)
+
+**Step 27:** Go to the input mapping context of the Gameplay Containers plugin and make sure the input buttons for all the actions are properly set.
+
+_**NOTE:** these are the default settings._
+
+![asdasdasd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/72f27823-7fb5-417c-a5a5-d823371299f1)
+
+**Step 28:** Go to the Gameplay Containers plugin, navigate to `Core > Abilities` folder, and verify the abilities settings. Make sure the abilities blueprints inherit from your project's main Gameplay Ability class. If you don't have a main Gameplay Ability class for your project, you can reparent them to use the default Gameplay Ability class.
+
+![qwdqwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/57a736ad-921f-4cb3-b904-66c37b23f706)
+![sdsadwdw](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/be2e8692-56b7-4b49-837d-1b49dd310458)
+
+**Make sure every ability have the same settings as in the pictures below: **
+
+![01](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/d8d40785-4c0d-43ac-8aba-3ef374e4a24c)
+![02](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/0076d176-e3bf-4f51-aa67-b19095f8cd39)
+![03](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/8007d90d-52f9-46c0-8f5e-05676b40a267)
+![04](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/7180faa7-a3d3-49ec-a20e-2c3d38e82f37)
+![05](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/98aa2a9c-32c0-47f1-935d-577ceac71d8f)
+![06](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/e407bb77-fe17-4916-829c-594a3d89bb59)
+![07](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/7e21dd3e-b271-43a5-9687-8e8ae935552d)
+![08](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/d550c9c8-31eb-44ab-873f-940d4878f99a)
+![09](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/f86ac830-147e-469c-a832-1331e5231f39)
+![10](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/759d74c0-ae28-4478-944d-4e9c638f004f)
+![11](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/b706803f-4f54-4af5-a659-2141d6683a02)
+![12](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/a8b0a5d8-4ef0-48e0-ac5b-80212f1922e4)
+![13](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/3a09093a-b454-47f4-90f6-88b2e1217968)
+![14](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/bd9fd9c3-53ee-41ac-ada5-7eed6afb977c)
+![15](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/ad4f24cd-6c3c-4c54-80fa-b1e795b7cdb9)
 
