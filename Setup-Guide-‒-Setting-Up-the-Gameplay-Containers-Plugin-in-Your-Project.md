@@ -181,10 +181,10 @@ _**NOTE:** these are the default settings._
 ![qwdqwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/57a736ad-921f-4cb3-b904-66c37b23f706)
 ![sdsadwdw](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/be2e8692-56b7-4b49-837d-1b49dd310458)
 
-**Make sure every ability have the same settings as in the pictures below: **
+**Make sure every ability have the same settings as in the pictures below:**
 
 ![01](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/d8d40785-4c0d-43ac-8aba-3ef374e4a24c)
-![02](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/0076d176-e3bf-4f51-aa67-b19095f8cd39)
+![02](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/280971d3-bd8f-41a8-af79-e418ff8142d6)
 ![03](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/8007d90d-52f9-46c0-8f5e-05676b40a267)
 ![04](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/7180faa7-a3d3-49ec-a20e-2c3d38e82f37)
 ![05](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/98aa2a9c-32c0-47f1-935d-577ceac71d8f)
@@ -198,4 +198,11 @@ _**NOTE:** these are the default settings._
 ![13](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/3a09093a-b454-47f4-90f6-88b2e1217968)
 ![14](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/bd9fd9c3-53ee-41ac-ada5-7eed6afb977c)
 ![15](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/ad4f24cd-6c3c-4c54-80fa-b1e795b7cdb9)
+
+**Step 29:** If you want to use Gameplay Effects to modify the container capacity using the `CapacitySet` attribute set, you need to configure which slot type should be affected by which attribute.
+
+**NOTE: By default we only modify the inventory capacity by inventory max capacity attribute from InventoryCapactiySet attribute set. You can add your own if you wish**
+
+![dadadad](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/c8cee834-f752-4aba-a9ba-bcbfd7df4e77)
+
 
