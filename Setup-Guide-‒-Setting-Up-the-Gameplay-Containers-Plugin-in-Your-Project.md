@@ -135,4 +135,33 @@ _**NOTE:** If your project was a c++ project already you might skip this_
 _Choose the class you created in C++_
 ![Captureadaadad](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/78ee03c2-4362-4960-87ad-39d38458b388)
 
+**Step 22:** After reparenting the Character class, you should see that components have been added from the C++ Character class we created.
+
+![testet55](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/05a610cb-f490-41a7-86f9-83ccca35851d)
+
+**Step 23:** Now, let's configure the components we added to our Character class.
+
+Starting with the inventory component make sure the container definition for each component is selected correctly.
+
+![dqwdqwdqwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/09f12450-4cf1-4508-9573-a9f43637d791)
+![Capture](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/ca4b5bdd-d981-49a2-8b70-cfe2296eb5d1)
+
+_In the container definition data asset you can specify how many slots the container will have and the UI style and widgets used to represent the container in the user interface. You can modify those settings as you wish_
+
+![Capturessss](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/cfcc2e03-6417-4a8c-8bf1-6320345ed02b)
+
+**Step 24:** Make sure the container definition for every container is properly selected.
+
+![qwdqwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/c363a405-af1a-4a25-8096-0bfa25f361c3)
+![aqdqwdqwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/aca3ff0c-4360-4449-a016-5ee4d3eabec1)
+
+_**NOTE:** Startup Items allows you to specify which items should be added to the container initially when the game starts._
+
+![asdasdasd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/a99cad77-bd4d-46a0-86ab-ec5f11b564ec)
+
+**Step 25:** Now, let's add the input mapping context of the Gameplay Container plugin to the player. I do this in the Begin Play function for this project, adding it after the default player mapping context.
+
+![ddwdwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/ed08e7c7-d7b3-4b64-b866-b4c957fbbc66)
+![qwdqwdqwdaaa](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/601f10f2-e740-4576-a26b-a2990710673d)
+
 
