@@ -87,11 +87,11 @@ See the image below for reference:
 
 Now the Gameplay Containers plugin provides 4 default ready-to-use containers:
 
-1. **Inventory Component:** Used to manage items and their quantities.
+1. **Inventory Component:** Used to manage items and their quantities. (Specifically for player classes)
    
-2. **Hotbar Component:** Allows quick access to items or abilities.
+2. **Hotbar Component:** Allows quick access to items or abilities. (Specifically for player classes, Recommended to put it in the Character class, can also work in player conrtoller)
 
-3. **Equipment Component:** Specifically for player classes (e.g., PlayerController, PlayerState, Character) to manage equipped items.
+3. **Equipment Component:** Manages player equipment (Recommended to put it in the Character class) to manage equipped items.
 
 4. **Gameplay Container Component:** General use container component for any actor class and can be customized in subclasses or child classes inheriting from it.
 
