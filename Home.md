@@ -18,6 +18,7 @@ This plugin enhances Unreal Engine's Gameplay Ability System by providing a flex
 2. **Demo Project**: Check out the [Demo Project](https://github.com/imnazake/gameplay-containers-demo) to see practical examples and implementation details.
 3. **Documentation**: Refer to the [API Reference](https://imnazake.github.io/gameplay-containers-docs/annotated.html) for detailed information on classes, functions, and properties.
 4. **Support**: Join our Discord server if you have any questions or if you need help. [Join Discord](https://discord.gg/AKavNKeDmd)
+5. **Roadmap**: [See the roadmap](https://github.com/imnazake/gameplay-containers-demo/wiki/Roadmap)
 
 ## Contribution
 
