@@ -69,34 +69,33 @@ See the code below for reference:
 
 **MyPlayerState.h**
 
-`// Fill out your copyright notice in the Description page of Project Settings.`
+// Fill out your copyright notice in the Description page of Project Settings.
 
-`#pragma once`
+`#pragma once
 
-`#include "CoreMinimal.h"`
-`#include "AbilitySystemInterface.h"`
-`#include "GameFramework/PlayerState.h"`
-`#include "MyPlayerState.generated.h"`
+`#include "CoreMinimal.h"
+`#include "AbilitySystemInterface.h"
+`#include "GameFramework/PlayerState.h"
+`#include "MyPlayerState.generated.h"
 
-`/**`
- `* `
- `*/`
-`UCLASS(Blueprintable, BlueprintType)`
-`class MYPROJECT_API AMyPlayerState : public APlayerState, public IAbilitySystemInterface `
-`{`
-	`GENERATED_BODY()`
+`/**
+ `* 
+ `*/
+`UCLASS(Blueprintable, BlueprintType)
+`class MYPROJECT_API AMyPlayerState : public APlayerState, public IAbilitySystemInterface
+`{
+    `GENERATED_BODY()
 
-`public:`
+`public:
+    `AMyPlayerState();
 
-	`AMyPlayerState();`
+    `// IAbilitySystemInterface
+    `virtual UAbilitySystemComponent* GetAbilitySystemComponent() const override;
+    `// ~IAbilitySystemInterface
 
-	`//~ IAbilitySystemInterface`
-	`virtual UAbilitySystemComponent* GetAbilitySystemComponent() const override;`
-	`//~ IAbilitySystemInterface`
-
-	`UPROPERTY(VisibleDefaultsOnly, BlueprintReadOnly, Category = "AbilitySystem")`
-	`UAbilitySystemComponent* AbilitySystemComponent;`
-	
+    `UPROPERTY(VisibleDefaultsOnly, BlueprintReadOnly, Category = "AbilitySystem")
+    `UAbilitySystemComponent* AbilitySystemComponent;
 `};`
+
 
 
