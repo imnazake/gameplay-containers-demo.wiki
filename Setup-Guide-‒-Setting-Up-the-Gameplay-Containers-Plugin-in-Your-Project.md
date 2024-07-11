@@ -78,6 +78,21 @@ See the image below for reference:
 
 ![xxxx](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/d69e0f3a-575f-49d1-9c0f-181e35c826ef)
 
+**Step 14:** In the Unreal Editor, navigate to `Tools`, select `Character Class`, and then click `Next`. Give it a name and press `Create Class`.
 
+![aaaaa](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/8ef4d8e3-0a0a-4de3-ba67-630f4f2b541d)
+![Captureqqqqdddd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/d946fc7c-d53b-4384-a2ea-6ddb50caf12f)
 
+**Step 15:** Close the Unreal Engine Editor and return to your IDE. You should see the new Character class added there. In that class, you will need to add some functions needed for Gameplay Ability System initialization.
 
+Now the Gameplay Containers plugin provides 4 default ready-to-use containers:
+
+1. **Inventory Component:** Used to manage items and their quantities.
+   
+2. **Hotbar Component:** Allows quick access to items or abilities.
+
+3. **Equipment Component:** Specifically for player classes (e.g., PlayerController, PlayerState, Character) to manage equipped items.
+
+4. **Gameplay Container Component:** General use container component for any actor class and can be customized in subclasses or child classes inheriting from it.
+
+_NOTE:_ _For AI or other actors, you can use the `GameplayContainerComponent` directly or create a custom component that subclassess the `GameplayContainerComponent`._
