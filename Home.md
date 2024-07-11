@@ -10,7 +10,6 @@ This plugin enhances Unreal Engine's Gameplay Ability System by providing a flex
 - **Item Handling**: Handle various types of items, including stacking, splitting, merging and attachments.
 - **Notification System**: Receive notifications for changes in specific containers, like item additions, removals, and updates.
 - **Network Replication**: Seamless multiplayer support with built-in network replication.
-- ~~**Overflow Handling**: Optionally support overflowing items when a container reaches its maximum capacity.~~ **(Unstable changes may be reintroduced in the future.)**
 - **Extensibility**: Easily integrate the plugin with other Unreal Engine systems and plugins.
 
 ## Getting Started
