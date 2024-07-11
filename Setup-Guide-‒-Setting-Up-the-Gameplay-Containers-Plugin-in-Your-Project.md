@@ -87,12 +87,17 @@ See the image below for reference:
 
 Now the Gameplay Containers plugin provides 4 default ready-to-use containers:
 
-1. **Inventory Component:** Used to manage items and their quantities. (Specifically for player classes)
+1. **Inventory Component:** Used to manage items and their quantities.
    
-2. **Hotbar Component:** Allows quick access to items or abilities. (Specifically for player classes, Recommended to put it in the Character class, can also work in player conrtoller)
+2. **Hotbar Component:** Allows quick access to items or abilities. (Recommended to put it in the Character class, can also work in player conrtoller)
 
-3. **Equipment Component:** Manages player equipment (Recommended to put it in the Character class) to manage equipped items.
+3. **Equipment Component:** Manages player equipment to manage equipped items. (Recommended to put it in the Character class)
 
 4. **Gameplay Container Component:** General use container component for any actor class and can be customized in subclasses or child classes inheriting from it.
 
-_NOTE:_ _For AI or other actors, you can use the `GameplayContainerComponent` directly or create a custom component that subclassess the `GameplayContainerComponent`._
+**Note:** Initialization of Gameplay Containers requires the Gameplay Ability System to be initialized. Therefore, you will need to add the Gameplay Container components (Inventory, Hotbar, Equipment, etc..) from C++. (Unless you expose the required initialization functions to blueprint, which is beyond the scope of this guide).
+
+**Step 16:** Now, let's add an Inventory, Hotbar, and Equipment components to our Character. In this example, we will use the Character class for all of them to keep it simple.
+
+
+
