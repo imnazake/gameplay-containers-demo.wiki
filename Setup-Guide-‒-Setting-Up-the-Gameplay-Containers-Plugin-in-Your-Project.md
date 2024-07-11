@@ -217,5 +217,13 @@ Since the gameplay ability system is on the player state in my case I will creat
 
 **Step 32:** Create a variable of type `Gameplay Ability Class` and make it an array. This variable will hold all the abilities that should be added to our player's Ability System component on Begin Play.
 
+Add all the ability from GameplayContainers plugin `Core/Abilities` in this array of gameplay ability classes
+
+![asdasdasd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/f1b6c744-32bd-474f-9a7e-4c0450135278)
+
+Then setup the blueprint code to grant the abilities to the ability system on begin play.
+
+![wwww](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/714284fd-319d-4079-81e7-afb3b812fd6d)
+
 
 
