@@ -261,7 +261,35 @@ Now open your player controller blueprint, and add the following blueprint nodes
 ![qqqqqss](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/6f13aec2-b11a-4465-a6a8-e1d20f373b53)
 ![dwdwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/50aa39e7-6b31-4c37-b1b6-8630d125cfb5)
 
+Next create 2 boolean varialbes in your player controller blueprint:
+`bWantsToOpenContextMenu` and `bWantsToOpenAttachmentsMenu`
 
+![qqwdqwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/66c46ec1-9aff-40e8-a38e-0c79f0af5bea)
 
+Next, add the following input actions for handling the context menu and attachment menu:
+
+![wdwdw](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/0e3b8fe5-6909-444c-89ec-d23a067d8ad1)
+![aaaaa](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/9082566d-bc35-4522-ac4e-3a4ed8ae6d3c)
+
+Now go to GameplayContainers plugin UI > Templates folder and open WBP_Slot widget:
+
+![qqqq](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/97549283-3643-4889-b770-fd7c6d14af9f)
+
+You will see 2 comments (white boxes with text written above):
+
+- For this one cast the owning player to your player controller blueprint, then get bWantstoOpenAttachmentMenu variable and connect it to the end node as shown in the picture below
+
+* Right click the cast node and click convert to pure cast to remove the execution pins from it.
+
+![aaaaaaa](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/ab363e39-98ff-4f3e-a933-573ae22b69ec)
+![qwdqwdqwdqwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/ee0aa8d4-a987-430a-af95-e02b97d390cb)
+
+- For the other one cast the owning player to your player controller blueprint, then get bWantsToOpenContextMenu variable and connect it to the end node as shown in the picture below
+
+![qqwdqwdqwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/d7106370-520f-4f2e-9fcf-2c459d756469)
+
+Now press compile and save for the slot widget blueprint.
+
+**Step 35:** Now lets setup the user interface (UI)
 
 
