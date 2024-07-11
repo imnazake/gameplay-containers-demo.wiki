@@ -39,7 +39,7 @@ I'm going to use the player state in this case.
 See the image below for reference:
 
 ![sss](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/aafafbf3-5a04-445a-8783-5ded7ba0b83f)
-![sss](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/57a90a6b-4645-49a8-898e-718613738947)
+![aaaa](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/69aa4067-e8f6-4af1-ae61-79318dbbb8e9)
 
 **Step 6:** After adding the C++ class for the Gameplay Ability System component (in this case, I used the `PlayerState` class), let's go ahead and edit the code. You will need to have an IDE set up on your computer to edit and compile the C++ code. Visual Studio Community edition is popular and is what most people use. I personally prefer JetBrains Rider IDE.
 
