@@ -48,7 +48,7 @@ See the image below for reference:
 
 See the image below for reference:
 
-![aaaa](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/5dcedb89-ca2a-4b23-8d81-9c4295cd8444)
+![qqq](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/7fb88e49-4d26-4650-939a-f5639058d607)
 
 **Step 8:** Now open `YourProject.Build.cs` and add the following module dependencies: `"GameplayAbilities"`, `"EnhancedInput"`, `"GameplayContainers"`.
 
