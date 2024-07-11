@@ -99,5 +99,22 @@ Now the Gameplay Containers plugin provides 4 default ready-to-use containers:
 
 **Step 16:** Now, let's add an Inventory, Hotbar, and Equipment components to our Character. In this example, we will use the Character class for all of them to keep it simple.
 
+1. **PossessedBy:** Override this function to handle when the character is possessed by a controller.
+
+2. **OnRep_PlayerState:** Override this function to handle when the PlayerState replicates to the client.
+
+3. **Inventory, Hotbar, Equipment Components** 
+
+![aaqdwdwqd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/c9b2a9c1-f97e-4d1e-a841-9e3913b6065b)
+
+**Step 17:** Now, let's implement the functionality we added to the Character class.
+
+![022](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/582c475d-2d8c-4304-b6e4-4afdddd95fa5)
+![aaadwdwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/34beaa7c-3019-4ed0-8d5f-19a835323c16)
+
+_**NOTE:** You will also need to add and implement this function for the equipment component to work properly_
+
+![00022](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/e47c7739-0226-4ae4-90ad-35b9c3acfd5a)
+![00333](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/a042730e-4371-4c51-b46e-a6da5e41ab52)
 
 
