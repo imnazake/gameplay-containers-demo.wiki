@@ -18,7 +18,7 @@
 
 ![wdwdwd](https://github.com/user-attachments/assets/05c5c1cf-a550-4a1e-878d-ad5c97474410)
 
-- Now head to `W_Inventory_Window` widget and delete the old blueprint widget if its still in there, then add the new one you just created
+- Now head to `W_Inventory_Window` widget in the `UI` folder and delete the old blueprint widget if its still in there, then add the new one you just created
 
 ![055](https://github.com/user-attachments/assets/054f615a-79f3-44f3-93f8-5dd696a57027)
 
