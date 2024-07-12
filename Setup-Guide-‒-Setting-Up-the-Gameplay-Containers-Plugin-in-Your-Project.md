@@ -271,7 +271,7 @@ Next, add the following input actions for handling the context menu and attachme
 ![wdwdw](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/0e3b8fe5-6909-444c-89ec-d23a067d8ad1)
 ![aaaaa](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/9082566d-bc35-4522-ac4e-3a4ed8ae6d3c)
 
-Now go to GameplayContainers plugin UI > Templates folder and open WBP_Slot widget:
+Now go to GameplayContainers plugin `UI > Templates` folder and open `W_Slot` widget:
 
 ![qqqq](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/97549283-3643-4889-b770-fd7c6d14af9f)
 
@@ -292,7 +292,7 @@ Now press compile and save for the slot widget blueprint.
 
 **Step 35:** Now lets setup the user interface (UI)
 
-For the user interface, you can either replicate/adjust the layout from the WBP_HUD and WBP_InventoryWindow widgets to your own widgets, or utilize both of those widgets directly. In `GameplayContainers/Content/UI`
+For the user interface, you can either replicate/adjust the layout from the `W_HUD` and `W_Inventory_Window` widgets to your own widgets, or utilize both of those widgets directly. In `GameplayContainers/Content/UI`
 
 ![dwdwd](https://github.com/imnazake/gameplay-containers-demo/assets/74614437/e85ca6be-f97a-4e3d-85ed-cef97e48a042)
 
